@@ -1,0 +1,196 @@
+/* Glacier — icy cool light theme leaning into #60a5fa & #2b2d42 */
+:root,
+:root[data-theme='glacier'] {
+  --accent-color: #60a5fa;
+  --accent2-color: #8d99ae;
+  --text-color: #18233a;
+  --text-color-old: #edf2f4;
+  --background2-color: #2b2d42;
+  --background-color: #e4ecf5;
+  --particles-color: #2b2d42;
+
+  --surface: #f7faff;
+  --surface-alt: #eaf1fa;
+  --surface-hover: #dfeaf8;
+  --border: #bfcfe3;
+  --border-subtle: #d3e0ef;
+  --text-muted: #4b5f7d;
+  --header-bg: #22293e;
+  --header-text: #eef4fc;
+  --header-muted: #b6c6de;
+  --header-border: #171c2b;
+  --header-hover: #313b57;
+  --accent-strong: #2563eb;
+  --accent-text: #1d4ed8;
+  --accent-contrast: #ffffff;
+
+  --win-bg: #e6f0fd;
+  --win-border: #9fc0ec;
+  --win-bar: #3b82f6;
+  --win-text: #1d4ed8;
+
+  --loss-bg: #f8ebee;
+  --loss-border: #dfb3be;
+  --loss-bar: #cf4e63;
+  --loss-text: #a52d43;
+
+  --self-row: #dce9fc;
+}
+
+/* Sage — calm mid-tone between light and dark */
+:root[data-theme='sage'] {
+  --accent-color: #b56a28;
+  --accent2-color: #cfa063;
+  --text-color: #23281b;
+  --text-color-old: #f2eed9;
+  --background2-color: #556134;
+  --background-color: #d6dccb;
+  --particles-color: #556134;
+
+  --surface: #e3e7da;
+  --surface-alt: #dadfd0;
+  --surface-hover: #cfd6c4;
+  --border: #aeb79a;
+  --border-subtle: #c3cbb0;
+  --text-muted: #4d563f;
+  --header-bg: #3e4728;
+  --header-text: #f2eed9;
+  --header-muted: #c8cfb3;
+  --header-border: #2f371e;
+  --header-hover: #4d5833;
+  --accent-strong: #a86122;
+  --accent-text: #8c4d18;
+  --accent-contrast: #f8f4e8;
+
+  --win-bg: #d5e0d1;
+  --win-border: #94ad8c;
+  --win-bar: #4f7a49;
+  --win-text: #2e5929;
+
+  --loss-bg: #e4d4cc;
+  --loss-border: #c29e8d;
+  --loss-bar: #ab573f;
+  --loss-text: #823620;
+
+  --self-row: #e6dec3;
+}
+
+/* Charcoal — warm espresso dark theme */
+:root[data-theme='charcoal'] {
+  --accent-color: #c87d55;
+  --accent2-color: #e6ccb2;
+  --text-color: #f5ebe0;
+  --text-color-old: #f5ebe0;
+  --background2-color: #4a3531;
+  --background-color: #281f1e;
+  --particles-color: #e6ccb2;
+
+  --surface: #322725;
+  --surface-alt: #3b2e2c;
+  --surface-hover: #423330;
+  --border: #55403b;
+  --border-subtle: #453531;
+  --text-muted: #cbb9a8;
+  --header-bg: #1f1716;
+  --header-text: #f5ebe0;
+  --header-muted: #d5c1af;
+  --header-border: #4a3531;
+  --header-hover: #3a2b28;
+  --accent-strong: #c87d55;
+  --accent-text: #e6ccb2;
+  --accent-contrast: #1e1615;
+
+  --win-bg: #26313a;
+  --win-border: #3d5669;
+  --win-bar: #6ca0c9;
+  --win-text: #9bc7eb;
+
+  --loss-bg: #3e2827;
+  --loss-border: #69403e;
+  --loss-bar: #c96860;
+  --loss-text: #ea9a92;
+
+  --self-row: #47392e;
+}
+
+/* Rage — hidden easter-egg theme (red on black, matching icon) */
+:root[data-theme='rage'] {
+  --accent-color: #ff1e1e;
+  --accent2-color: #b31212;
+  --text-color: #ff3b3b;
+  --text-color-old: #ff2a2a;
+  --background2-color: #140000;
+  --background-color: #050505;
+  --particles-color: #ff0000;
+
+  --surface: #0d0d0d;
+  --surface-alt: #140808;
+  --surface-hover: #1f0a0a;
+  --border: #5a0b0b;
+  --border-subtle: #330808;
+  --text-muted: #c94a4a;
+  --header-bg: #000000;
+  --header-text: #ff2424;
+  --header-muted: #bf3434;
+  --header-border: #6e0a0a;
+  --header-hover: #1c0707;
+  --accent-strong: #ff0000;
+  --accent-text: #ff3333;
+  --accent-contrast: #000000;
+
+  --win-bg: #160909;
+  --win-border: #6e1515;
+  --win-bar: #ff2626;
+  --win-text: #ff5c5c;
+
+  --loss-bg: #100505;
+  --loss-border: #4d0d0d;
+  --loss-bar: #8c1111;
+  --loss-text: #c94242;
+
+  --self-row: #260909;
+}
+
+:root {
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  font-family: var(--sans);
+  font-size: 13.5px;
+  line-height: 1.4;
+  color: var(--text-color);
+  background: var(--background-color);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--background-color);
+  color: var(--text-color);
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+code {
+  font-family: var(--mono);
+  font-size: 11.5px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border-subtle);
+  padding: 1px 4px;
+  border-radius: 2px;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
